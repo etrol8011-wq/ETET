@@ -40,8 +40,8 @@
 </head>
 <body>
   <h1>JJ 日K標的掃描報表</h1>
-  <div class="meta">掃描時間：2026-11-26 21:45　共符合 172 檔</div>
-  <div class="tabs"><button class="tab active" data-tab="A" onclick="showTab('A')">① 多方・MACD紅柱・已黃金交叉・持股線≥多空線 <span class="count">(13)</span></button><button class="tab" data-tab="B" onclick="showTab('B')">② 多方・MACD紅柱・尚未黃金交叉(OSC<0)・持股線≥多空線 <span class="count">(37)</span></button><button class="tab" data-tab="C" onclick="showTab('C')">③ 空方・MACD綠柱・已死亡交叉・持股線≤多空線 <span class="count">(101)</span></button><button class="tab" data-tab="D" onclick="showTab('D')">④ 空方・MACD綠柱・尚未死亡交叉(OSC>0)・持股線≤多空線 <span class="count">(21)</span></button></div>
+  <div class="meta">掃描時間：2026-11-27 21:48　共符合 167 檔</div>
+  <div class="tabs"><button class="tab active" data-tab="A" onclick="showTab('A')">① 多方・MACD紅柱・已黃金交叉・持股線≥多空線 <span class="count">(16)</span></button><button class="tab" data-tab="B" onclick="showTab('B')">② 多方・MACD紅柱・尚未黃金交叉(OSC<0)・持股線≥多空線 <span class="count">(27)</span></button><button class="tab" data-tab="C" onclick="showTab('C')">③ 空方・MACD綠柱・已死亡交叉・持股線≤多空線 <span class="count">(88)</span></button><button class="tab" data-tab="D" onclick="showTab('D')">④ 空方・MACD綠柱・尚未死亡交叉(OSC>0)・持股線≤多空線 <span class="count">(36)</span></button></div>
   <div class="filters">
     <label><input type="checkbox" id="filterVol" onchange="applyFilters()"> 只顯示量增</label>
     <label><input type="checkbox" id="filterFutures" onchange="applyFilters()"> 只顯示有期貨</label>
@@ -50,69 +50,83 @@
   </div>
   
         <section class="panel active" id="panel-A">
-          <div class="panel-meta">顯示 <span class="shown-count">13</span> / 13 檔</div>
+          <div class="panel-meta">顯示 <span class="shown-count">16</span> / 16 檔</div>
           <div class="grid">
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
               <div class="card-head">
-                <span class="sym">1259</span>
-                <span class="name">安心</span>
-                <span class="price">收盤 70.50</span>
+                <span class="sym">1468</span>
+                <span class="name">昶和</span>
+                <span class="price">收盤 13.80</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">傳產-觀光</span>
+                <span class="tag">傳產-紡織纖維</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/1259.png" loading="lazy">
+              <img src="images/1468.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
+              <div class="card-head">
+                <span class="sym">1470</span>
+                <span class="name">大統新創</span>
+                <span class="price">收盤 25.25</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-紡織纖維</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/1470.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="傳產-紡織纖維">
               <div class="card-head">
                 <span class="sym">1477</span>
                 <span class="name">聚陽</span>
-                <span class="price">收盤 233.00</span>
+                <span class="price">收盤 235.00</span>
                 <span class="level">位階 高</span>
                 <span class="tag">傳產-紡織纖維</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨有</span>
                 <span class="tag">量遞增</span>
-                <span class="tag">保證金 原始 $62,911，小 $3,146</span>
+                <span class="tag">保證金 原始 $63,451，小 $3,173</span>
               </div>
               <img src="images/1477.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">1808</span>
                 <span class="name">潤隆</span>
-                <span class="price">收盤 35.70</span>
+                <span class="price">收盤 36.50</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/1808.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="電子上游-PCB-製造">
               <div class="card-head">
-                <span class="sym">2597</span>
-                <span class="name">潤弘</span>
-                <span class="price">收盤 193.00</span>
+                <span class="sym">2355</span>
+                <span class="name">敬鵬</span>
+                <span class="price">收盤 59.20</span>
                 <span class="level">位階 高</span>
-                <span class="tag">傳產-營建</span>
+                <span class="tag">電子上游-PCB-製造</span>
                 <span class="tag">權證有</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
+                <span class="tag">期貨有</span>
+                <span class="tag">量遞增</span>
+                <span class="tag">保證金 原始 $19,181</span>
               </div>
-              <img src="images/2597.png" loading="lazy">
+              <img src="images/2355.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
               <div class="card-head">
                 <span class="sym">2756</span>
                 <span class="name">聯發國際</span>
-                <span class="price">收盤 67.30</span>
+                <span class="price">收盤 68.90</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-觀光</span>
                 <span class="tag">權證無</span>
@@ -124,14 +138,28 @@
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">4198</span>
-                <span class="name">欣大健康</span>
-                <span class="price">收盤 47.00</span>
+                <span class="sym">4173</span>
+                <span class="name">久裕</span>
+                <span class="price">收盤 18.40</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/4173.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+              <div class="card-head">
+                <span class="sym">4198</span>
+                <span class="name">欣大健康</span>
+                <span class="price">收盤 47.10</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-生技</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/4198.png" loading="lazy">
@@ -140,7 +168,7 @@
               <div class="card-head">
                 <span class="sym">4502</span>
                 <span class="name">健信</span>
-                <span class="price">收盤 15.95</span>
+                <span class="price">收盤 16.00</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-汽車零組件</span>
                 <span class="tag">權證無</span>
@@ -154,7 +182,7 @@
               <div class="card-head">
                 <span class="sym">5521</span>
                 <span class="name">工信</span>
-                <span class="price">收盤 11.40</span>
+                <span class="price">收盤 11.15</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
@@ -164,91 +192,105 @@
               </div>
               <img src="images/5521.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">5548</span>
                 <span class="name">安倉</span>
-                <span class="price">收盤 21.30</span>
+                <span class="price">收盤 21.35</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/5548.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-航運">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">5601</span>
-                <span class="name">台聯櫃</span>
-                <span class="price">收盤 34.00</span>
+                <span class="sym">6782</span>
+                <span class="name">視陽</span>
+                <span class="price">收盤 306.50</span>
+                <span class="level">位階 高</span>
+                <span class="tag">傳產-生技</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/6782.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+              <div class="card-head">
+                <span class="sym">6904</span>
+                <span class="name">伯鑫</span>
+                <span class="price">收盤 128.00</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">傳產-航運</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/5601.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
-              <div class="card-head">
-                <span class="sym">6140</span>
-                <span class="name">訊達電腦</span>
-                <span class="price">收盤 33.50</span>
-                <span class="level">位階 高</span>
-                <span class="tag">軟體-系統整合</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/6140.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
-              <div class="card-head">
-                <span class="sym">6590</span>
-                <span class="name">普鴻</span>
-                <span class="price">收盤 86.10</span>
-                <span class="level">位階 高</span>
-                <span class="tag">軟體-系統整合</span>
+                <span class="tag">傳產-其他</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/6590.png" loading="lazy">
+              <img src="images/6904.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="傳產-生技">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">6782</span>
-                <span class="name">視陽</span>
-                <span class="price">收盤 310.50</span>
+                <span class="sym">8432</span>
+                <span class="name">東生華</span>
+                <span class="price">收盤 65.00</span>
                 <span class="level">位階 高</span>
                 <span class="tag">傳產-生技</span>
-                <span class="tag">權證有</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/8432.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+              <div class="card-head">
+                <span class="sym">9931</span>
+                <span class="name">欣高</span>
+                <span class="price">收盤 34.70</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-其他</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/9931.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+              <div class="card-head">
+                <span class="sym">9935</span>
+                <span class="name">慶豐富</span>
+                <span class="price">收盤 20.35</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-其他</span>
+                <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/6782.png" loading="lazy">
+              <img src="images/9935.png" loading="lazy">
             </div></div>
         </section>
         <section class="panel" id="panel-B">
-          <div class="panel-meta">顯示 <span class="shown-count">37</span> / 37 檔</div>
+          <div class="panel-meta">顯示 <span class="shown-count">27</span> / 27 檔</div>
           <div class="grid">
             <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-食品">
               <div class="card-head">
                 <span class="sym">1216</span>
                 <span class="name">統一</span>
-                <span class="price">收盤 78.50</span>
+                <span class="price">收盤 77.90</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-食品</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨有</span>
                 <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $21,195</span>
+                <span class="tag">保證金 原始 $21,033</span>
               </div>
               <img src="images/1216.png" loading="lazy">
             </div>
@@ -256,7 +298,7 @@
               <div class="card-head">
                 <span class="sym">1232</span>
                 <span class="name">大統益</span>
-                <span class="price">收盤 161.00</span>
+                <span class="price">收盤 161.50</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-食品</span>
                 <span class="tag">權證無</span>
@@ -266,11 +308,39 @@
               </div>
               <img src="images/1232.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-塑膠">
+              <div class="card-head">
+                <span class="sym">1323</span>
+                <span class="name">永裕</span>
+                <span class="price">收盤 22.20</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-塑膠</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/1323.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">1456</span>
                 <span class="name">怡華</span>
-                <span class="price">收盤 14.70</span>
+                <span class="price">收盤 14.75</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-營建</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/1456.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+              <div class="card-head">
+                <span class="sym">1472</span>
+                <span class="name">三洋實業</span>
+                <span class="price">收盤 88.80</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
@@ -278,32 +348,18 @@
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/1456.png" loading="lazy">
+              <img src="images/1472.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
-              <div class="card-head">
-                <span class="sym">1468</span>
-                <span class="name">昶和</span>
-                <span class="price">收盤 13.55</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-紡織纖維</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/1468.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-消費電子">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子下游-消費電子">
               <div class="card-head">
                 <span class="sym">1614</span>
                 <span class="name">三洋電</span>
-                <span class="price">收盤 31.85</span>
+                <span class="price">收盤 32.20</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">電子下游-消費電子</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/1614.png" loading="lazy">
@@ -312,7 +368,7 @@
               <div class="card-head">
                 <span class="sym">1817</span>
                 <span class="name">凱撒衛</span>
-                <span class="price">收盤 39.95</span>
+                <span class="price">收盤 40.10</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">玻璃</span>
                 <span class="tag">權證無</span>
@@ -322,44 +378,30 @@
               </div>
               <img src="images/1817.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
               <div class="card-head">
                 <span class="sym">2008</span>
                 <span class="name">高興昌</span>
-                <span class="price">收盤 30.70</span>
+                <span class="price">收盤 31.00</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-鋼鐵</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/2008.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
-              <div class="card-head">
-                <span class="sym">2033</span>
-                <span class="name">佳大</span>
-                <span class="price">收盤 69.80</span>
-                <span class="level">位階 高</span>
-                <span class="tag">傳產-鋼鐵</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/2033.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-汽車">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-汽車">
               <div class="card-head">
                 <span class="sym">2207</span>
                 <span class="name">和泰車</span>
-                <span class="price">收盤 531.00</span>
+                <span class="price">收盤 533.00</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-汽車</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/2207.png" loading="lazy">
@@ -382,7 +424,7 @@
               <div class="card-head">
                 <span class="sym">2254</span>
                 <span class="name">巨鎧精密-創</span>
-                <span class="price">收盤 110.50</span>
+                <span class="price">收盤 111.00</span>
                 <span class="level">位階 高</span>
                 <span class="tag">傳產-汽車</span>
                 <span class="tag">權證無</span>
@@ -392,31 +434,17 @@
               </div>
               <img src="images/2254.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="電子上游-PCB-製造">
-              <div class="card-head">
-                <span class="sym">2355</span>
-                <span class="name">敬鵬</span>
-                <span class="price">收盤 60.20</span>
-                <span class="level">位階 高</span>
-                <span class="tag">電子上游-PCB-製造</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨有</span>
-                <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $19,505</span>
-              </div>
-              <img src="images/2355.png" loading="lazy">
-            </div>
             <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="電子下游-電信服務">
               <div class="card-head">
                 <span class="sym">2412</span>
                 <span class="name">中華電</span>
-                <span class="price">收盤 166.50</span>
+                <span class="price">收盤 165.50</span>
                 <span class="level">位階 高</span>
                 <span class="tag">電子下游-電信服務</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨有</span>
                 <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $44,955</span>
+                <span class="tag">保證金 原始 $44,685</span>
               </div>
               <img src="images/2412.png" loading="lazy">
             </div>
@@ -424,7 +452,7 @@
               <div class="card-head">
                 <span class="sym">2453</span>
                 <span class="name">凌群</span>
-                <span class="price">收盤 57.50</span>
+                <span class="price">收盤 56.50</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
@@ -434,39 +462,11 @@
               </div>
               <img src="images/2453.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
-              <div class="card-head">
-                <span class="sym">2516</span>
-                <span class="name">新建</span>
-                <span class="price">收盤 17.10</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-營建</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/2516.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-航運">
-              <div class="card-head">
-                <span class="sym">2603</span>
-                <span class="name">長榮</span>
-                <span class="price">收盤 254.00</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-航運</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨有</span>
-                <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $68,580</span>
-              </div>
-              <img src="images/2603.png" loading="lazy">
-            </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-航運">
               <div class="card-head">
                 <span class="sym">2643</span>
                 <span class="name">捷迅</span>
-                <span class="price">收盤 67.00</span>
+                <span class="price">收盤 67.30</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-航運</span>
                 <span class="tag">權證無</span>
@@ -476,61 +476,61 @@
               </div>
               <img src="images/2643.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="金融-保險">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-記憶體銷售">
               <div class="card-head">
-                <span class="sym">2850</span>
-                <span class="name">新產</span>
-                <span class="price">收盤 161.50</span>
+                <span class="sym">3054</span>
+                <span class="name">立萬利</span>
+                <span class="price">收盤 59.90</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">金融-保險</span>
+                <span class="tag">電子上游-記憶體銷售</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/2850.png" loading="lazy">
+              <img src="images/3054.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="軟體-遊戲">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">3293</span>
-                <span class="name">鈊象</span>
-                <span class="price">收盤 784.00</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">軟體-遊戲</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨有</span>
-                <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $211,680，小 $10,584</span>
-              </div>
-              <img src="images/3293.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-LED照明及光元件">
-              <div class="card-head">
-                <span class="sym">3609</span>
-                <span class="name">三一東林</span>
-                <span class="price">收盤 29.50</span>
-                <span class="level">位階 高</span>
-                <span class="tag">電子上游-LED照明及光元件</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/3609.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
-              <div class="card-head">
-                <span class="sym">4173</span>
-                <span class="name">久裕</span>
-                <span class="price">收盤 17.90</span>
+                <span class="sym">3164</span>
+                <span class="name">景岳</span>
+                <span class="price">收盤 17.00</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/4173.png" loading="lazy">
+              <img src="images/3164.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="軟體-遊戲">
+              <div class="card-head">
+                <span class="sym">3293</span>
+                <span class="name">鈊象</span>
+                <span class="price">收盤 781.00</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">軟體-遊戲</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨有</span>
+                <span class="tag">量遞增</span>
+                <span class="tag">保證金 原始 $210,870，小 $10,544</span>
+              </div>
+              <img src="images/3293.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-LED照明及光元件">
+              <div class="card-head">
+                <span class="sym">3609</span>
+                <span class="name">三一東林</span>
+                <span class="price">收盤 29.70</span>
+                <span class="level">位階 高</span>
+                <span class="tag">電子上游-LED照明及光元件</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/3609.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
@@ -545,34 +545,6 @@
                 
               </div>
               <img src="images/4183.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-化學工業">
-              <div class="card-head">
-                <span class="sym">4754</span>
-                <span class="name">國碳科</span>
-                <span class="price">收盤 38.00</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-化學工業</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/4754.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-LED照明及光元件">
-              <div class="card-head">
-                <span class="sym">5230</span>
-                <span class="name">雷笛克光學</span>
-                <span class="price">收盤 31.45</span>
-                <span class="level">位階 高</span>
-                <span class="tag">電子上游-LED照明及光元件</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/5230.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-PCB-製造">
               <div class="card-head">
@@ -592,7 +564,7 @@
               <div class="card-head">
                 <span class="sym">6240</span>
                 <span class="name">松崗</span>
-                <span class="price">收盤 30.65</span>
+                <span class="price">收盤 30.30</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
@@ -602,35 +574,7 @@
               </div>
               <img src="images/6240.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
-              <div class="card-head">
-                <span class="sym">6461</span>
-                <span class="name">益得</span>
-                <span class="price">收盤 26.85</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-生技</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6461.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
-              <div class="card-head">
-                <span class="sym">6655</span>
-                <span class="name">科定</span>
-                <span class="price">收盤 138.50</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-其他</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/6655.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-網通">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子中游-網通">
               <div class="card-head">
                 <span class="sym">6674</span>
                 <span class="name">鋐寶科技</span>
@@ -639,30 +583,16 @@
                 <span class="tag">電子中游-網通</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/6674.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="軟體-系統整合">
-              <div class="card-head">
-                <span class="sym">6690</span>
-                <span class="name">安碁資訊</span>
-                <span class="price">收盤 196.00</span>
-                <span class="level">位階 高</span>
-                <span class="tag">軟體-系統整合</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6690.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="軟體-系統整合">
               <div class="card-head">
                 <span class="sym">6870</span>
                 <span class="name">騰雲</span>
-                <span class="price">收盤 446.50</span>
+                <span class="price">收盤 486.50</span>
                 <span class="level">位階 高</span>
                 <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證有</span>
@@ -672,33 +602,19 @@
               </div>
               <img src="images/6870.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="軟體-系統整合">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-食品">
               <div class="card-head">
-                <span class="sym">6925</span>
-                <span class="name">意藍</span>
-                <span class="price">收盤 113.50</span>
-                <span class="level">位階 高</span>
-                <span class="tag">軟體-系統整合</span>
-                <span class="tag">權證有</span>
+                <span class="sym">6952</span>
+                <span class="name">大武山</span>
+                <span class="price">收盤 40.30</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-食品</span>
+                <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/6925.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-運動休閒">
-              <div class="card-head">
-                <span class="sym">7811</span>
-                <span class="name">民盛</span>
-                <span class="price">收盤 72.50</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-運動休閒</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/7811.png" loading="lazy">
+              <img src="images/6952.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-網通">
               <div class="card-head">
@@ -714,39 +630,25 @@
               </div>
               <img src="images/8176.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子下游-顯示器">
               <div class="card-head">
-                <span class="sym">8432</span>
-                <span class="name">東生華</span>
-                <span class="price">收盤 64.50</span>
-                <span class="level">位階 高</span>
-                <span class="tag">傳產-生技</span>
+                <span class="sym">9912</span>
+                <span class="name">偉聯</span>
+                <span class="price">收盤 13.15</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">電子下游-顯示器</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/8432.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
-              <div class="card-head">
-                <span class="sym">9926</span>
-                <span class="name">新海</span>
-                <span class="price">收盤 49.30</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-其他</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/9926.png" loading="lazy">
+              <img src="images/9912.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
               <div class="card-head">
-                <span class="sym">9931</span>
-                <span class="name">欣高</span>
-                <span class="price">收盤 34.55</span>
+                <span class="sym">9926</span>
+                <span class="name">新海</span>
+                <span class="price">收盤 49.65</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-其他</span>
                 <span class="tag">權證無</span>
@@ -754,64 +656,22 @@
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/9931.png" loading="lazy">
+              <img src="images/9926.png" loading="lazy">
             </div></div>
         </section>
         <section class="panel" id="panel-C">
-          <div class="panel-meta">顯示 <span class="shown-count">101</span> / 101 檔</div>
+          <div class="panel-meta">顯示 <span class="shown-count">88</span> / 88 檔</div>
           <div class="grid">
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-食品">
-              <div class="card-head">
-                <span class="sym">1203</span>
-                <span class="name">味王</span>
-                <span class="price">收盤 40.80</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-食品</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/1203.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-食品">
-              <div class="card-head">
-                <span class="sym">1235</span>
-                <span class="name">興泰</span>
-                <span class="price">收盤 29.75</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-食品</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/1235.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
-              <div class="card-head">
-                <span class="sym">1410</span>
-                <span class="name">南染</span>
-                <span class="price">收盤 23.35</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-紡織纖維</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/1410.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
               <div class="card-head">
                 <span class="sym">1416</span>
                 <span class="name">廣豐</span>
-                <span class="price">收盤 14.45</span>
+                <span class="price">收盤 14.00</span>
                 <span class="level">位階 高</span>
                 <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/1416.png" loading="lazy">
@@ -830,25 +690,11 @@
               </div>
               <img src="images/1418.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
-              <div class="card-head">
-                <span class="sym">1463</span>
-                <span class="name">強盛新</span>
-                <span class="price">收盤 16.95</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-紡織纖維</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/1463.png" loading="lazy">
-            </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
               <div class="card-head">
-                <span class="sym">1475</span>
-                <span class="name">業旺</span>
-                <span class="price">收盤 23.35</span>
+                <span class="sym">1465</span>
+                <span class="name">偉全</span>
+                <span class="price">收盤 10.55</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-紡織纖維</span>
                 <span class="tag">權證無</span>
@@ -856,27 +702,13 @@
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/1475.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-汽車零組件">
-              <div class="card-head">
-                <span class="sym">1525</span>
-                <span class="name">江申</span>
-                <span class="price">收盤 61.60</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-汽車零組件</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/1525.png" loading="lazy">
+              <img src="images/1465.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-電機">
               <div class="card-head">
                 <span class="sym">1541</span>
                 <span class="name">錩泰</span>
-                <span class="price">收盤 17.90</span>
+                <span class="price">收盤 18.05</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-電機</span>
                 <span class="tag">權證無</span>
@@ -886,95 +718,53 @@
               </div>
               <img src="images/1541.png" loading="lazy">
             </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-運動休閒">
+              <div class="card-head">
+                <span class="sym">1593</span>
+                <span class="name">祺驊</span>
+                <span class="price">收盤 30.25</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-運動休閒</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/1593.png" loading="lazy">
+            </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">1799</span>
-                <span class="name">易威</span>
-                <span class="price">收盤 20.95</span>
-                <span class="level">位階 低</span>
+                <span class="sym">1720</span>
+                <span class="name">生達</span>
+                <span class="price">收盤 52.80</span>
+                <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/1799.png" loading="lazy">
+              <img src="images/1720.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-玻璃陶瓷">
               <div class="card-head">
-                <span class="sym">1805</span>
-                <span class="name">寶徠</span>
-                <span class="price">收盤 9.16</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-營建</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/1805.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-紙業">
-              <div class="card-head">
-                <span class="sym">1903</span>
-                <span class="name">士紙</span>
-                <span class="price">收盤 40.15</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-紙業</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/1903.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-鋼鐵">
-              <div class="card-head">
-                <span class="sym">2027</span>
-                <span class="name">大成鋼</span>
-                <span class="price">收盤 44.00</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-鋼鐵</span>
+                <span class="sym">1802</span>
+                <span class="name">台玻</span>
+                <span class="price">收盤 56.40</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-玻璃陶瓷</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨有</span>
                 <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $11,880</span>
+                <span class="tag">保證金 原始 $25,888</span>
               </div>
-              <img src="images/2027.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
-              <div class="card-head">
-                <span class="sym">2035</span>
-                <span class="name">唐榮公司</span>
-                <span class="price">收盤 26.00</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-鋼鐵</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/2035.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-電機">
-              <div class="card-head">
-                <span class="sym">2067</span>
-                <span class="name">嘉鋼</span>
-                <span class="price">收盤 2.92</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-電機</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/2067.png" loading="lazy">
+              <img src="images/1802.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-電線電纜">
               <div class="card-head">
                 <span class="sym">2073</span>
                 <span class="name">雄順</span>
-                <span class="price">收盤 24.50</span>
+                <span class="price">收盤 25.10</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-電線電纜</span>
                 <span class="tag">權證無</span>
@@ -984,11 +774,25 @@
               </div>
               <img src="images/2073.png" loading="lazy">
             </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-LED照明及光元件">
+              <div class="card-head">
+                <span class="sym">2438</span>
+                <span class="name">翔耀</span>
+                <span class="price">收盤 14.00</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子上游-LED照明及光元件</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/2438.png" loading="lazy">
+            </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-消費電子">
               <div class="card-head">
                 <span class="sym">2477</span>
                 <span class="name">美隆電</span>
-                <span class="price">收盤 19.90</span>
+                <span class="price">收盤 20.05</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子下游-消費電子</span>
                 <span class="tag">權證無</span>
@@ -998,109 +802,123 @@
               </div>
               <img src="images/2477.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">2537</span>
                 <span class="name">聯上發</span>
-                <span class="price">收盤 9.90</span>
+                <span class="price">收盤 9.84</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/2537.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="金融-金控">
+            <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="傳產-航運">
+              <div class="card-head">
+                <span class="sym">2606</span>
+                <span class="name">裕民</span>
+                <span class="price">收盤 66.50</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-航運</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨有</span>
+                <span class="tag">量遞增</span>
+                <span class="tag">保證金 原始 $21,546</span>
+              </div>
+              <img src="images/2606.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-航運">
+              <div class="card-head">
+                <span class="sym">2636</span>
+                <span class="name">台驊控股</span>
+                <span class="price">收盤 68.90</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-航運</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/2636.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="金融-金控">
               <div class="card-head">
                 <span class="sym">2890</span>
                 <span class="name">永豐金</span>
-                <span class="price">收盤 35.55</span>
+                <span class="price">收盤 35.05</span>
                 <span class="level">位階 低</span>
                 <span class="tag">金融-金控</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨有</span>
-                <span class="tag">量遞增</span>
-                <span class="tag">保證金 原始 $9,599</span>
+                <span class="tag">量遞減</span>
+                <span class="tag">保證金 原始 $9,464</span>
               </div>
               <img src="images/2890.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-航運">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-百貨">
               <div class="card-head">
-                <span class="sym">2904</span>
-                <span class="name">匯僑</span>
-                <span class="price">收盤 11.10</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-航運</span>
+                <span class="sym">2906</span>
+                <span class="name">高林</span>
+                <span class="price">收盤 13.30</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-百貨</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/2904.png" loading="lazy">
+              <img src="images/2906.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-百貨">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-百貨">
               <div class="card-head">
                 <span class="sym">2945</span>
                 <span class="name">三商家購</span>
-                <span class="price">收盤 35.10</span>
+                <span class="price">收盤 35.40</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-百貨</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/2945.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-電機">
               <div class="card-head">
-                <span class="sym">2948</span>
-                <span class="name">寶陞</span>
-                <span class="price">收盤 33.50</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-其他</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/2948.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子中游-LCD-零組件">
-              <div class="card-head">
-                <span class="sym">3049</span>
-                <span class="name">精金</span>
-                <span class="price">收盤 10.15</span>
+                <span class="sym">3018</span>
+                <span class="name">隆銘綠能</span>
+                <span class="price">收盤 8.05</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子中游-LCD-零組件</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/3049.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-顯示器">
-              <div class="card-head">
-                <span class="sym">3168</span>
-                <span class="name">眾福科</span>
-                <span class="price">收盤 39.20</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">電子下游-顯示器</span>
+                <span class="tag">傳產-電機</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/3168.png" loading="lazy">
+              <img src="images/3018.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子中游-磁碟陣列">
+              <div class="card-head">
+                <span class="sym">3057</span>
+                <span class="name">喬鼎</span>
+                <span class="price">收盤 10.45</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-磁碟陣列</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/3057.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子上游-IC-通路">
               <div class="card-head">
                 <span class="sym">3209</span>
                 <span class="name">全科</span>
-                <span class="price">收盤 42.30</span>
+                <span class="price">收盤 41.65</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">電子上游-IC-通路</span>
                 <span class="tag">權證有</span>
@@ -1110,39 +928,25 @@
               </div>
               <img src="images/3209.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="電子中游-儀器設備工程">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="電子上游-IC-設計">
               <div class="card-head">
-                <span class="sym">3219</span>
-                <span class="name">倚強科</span>
-                <span class="price">收盤 80.20</span>
+                <span class="sym">3228</span>
+                <span class="name">金麗科</span>
+                <span class="price">收盤 92.50</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子中游-儀器設備工程</span>
+                <span class="tag">電子上游-IC-設計</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/3219.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-電子元件通路">
-              <div class="card-head">
-                <span class="sym">3224</span>
-                <span class="name">三顧</span>
-                <span class="price">收盤 28.20</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子中游-電子元件通路</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/3224.png" loading="lazy">
+              <img src="images/3228.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-IC-通路">
               <div class="card-head">
                 <span class="sym">3232</span>
                 <span class="name">昱捷</span>
-                <span class="price">收盤 16.95</span>
+                <span class="price">收盤 17.00</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子上游-IC-通路</span>
                 <span class="tag">權證無</span>
@@ -1152,16 +956,16 @@
               </div>
               <img src="images/3232.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
               <div class="card-head">
                 <span class="sym">3252</span>
                 <span class="name">海灣</span>
-                <span class="price">收盤 13.70</span>
+                <span class="price">收盤 13.95</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-觀光</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/3252.png" loading="lazy">
@@ -1170,7 +974,7 @@
               <div class="card-head">
                 <span class="sym">3259</span>
                 <span class="name">鑫創</span>
-                <span class="price">收盤 5.08</span>
+                <span class="price">收盤 4.90</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子上游-IC-設計</span>
                 <span class="tag">權證無</span>
@@ -1180,30 +984,30 @@
               </div>
               <img src="images/3259.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-PCB-製造">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-電源供應器">
               <div class="card-head">
-                <span class="sym">3276</span>
-                <span class="name">宇環</span>
-                <span class="price">收盤 11.90</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子上游-PCB-製造</span>
+                <span class="sym">3332</span>
+                <span class="name">幸康</span>
+                <span class="price">收盤 60.00</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">電子中游-電源供應器</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/3276.png" loading="lazy">
+              <img src="images/3332.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子下游-安全監控">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-安全監控">
               <div class="card-head">
                 <span class="sym">3434</span>
                 <span class="name">哲固</span>
-                <span class="price">收盤 27.70</span>
+                <span class="price">收盤 27.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子下游-安全監控</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/3434.png" loading="lazy">
@@ -1212,7 +1016,7 @@
               <div class="card-head">
                 <span class="sym">3465</span>
                 <span class="name">進泰電子</span>
-                <span class="price">收盤 21.90</span>
+                <span class="price">收盤 21.70</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子下游-消費電子</span>
                 <span class="tag">權證無</span>
@@ -1222,67 +1026,81 @@
               </div>
               <img src="images/3465.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-通訊設備">
-              <div class="card-head">
-                <span class="sym">3499</span>
-                <span class="name">環天科</span>
-                <span class="price">收盤 9.77</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子中游-通訊設備</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/3499.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">3521</span>
                 <span class="name">台鋼建設</span>
-                <span class="price">收盤 10.60</span>
+                <span class="price">收盤 10.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-營建</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/3521.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
-              <div class="card-head">
-                <span class="sym">3570</span>
-                <span class="name">大塚</span>
-                <span class="price">收盤 162.50</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">軟體-系統整合</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/3570.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子中游-機殼">
-              <div class="card-head">
-                <span class="sym">3593</span>
-                <span class="name">力銘</span>
-                <span class="price">收盤 4.59</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子中游-機殼</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
+              <img src="images/3521.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="軟體-遊戲">
+              <div class="card-head">
+                <span class="sym">3546</span>
+                <span class="name">宇峻</span>
+                <span class="price">收盤 69.30</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">軟體-遊戲</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/3546.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
+              <div class="card-head">
+                <span class="sym">3570</span>
+                <span class="name">大塚</span>
+                <span class="price">收盤 159.00</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">軟體-系統整合</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/3570.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-機殼">
+              <div class="card-head">
+                <span class="sym">3593</span>
+                <span class="name">力銘</span>
+                <span class="price">收盤 4.14</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-機殼</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
               <img src="images/3593.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子中游-變壓器與UPS">
+              <div class="card-head">
+                <span class="sym">3617</span>
+                <span class="name">碩天</span>
+                <span class="price">收盤 236.50</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">電子中游-變壓器與UPS</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/3617.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="櫃通訊網路">
               <div class="card-head">
                 <span class="sym">3672</span>
                 <span class="name">康聯訊</span>
-                <span class="price">收盤 8.21</span>
+                <span class="price">收盤 8.22</span>
                 <span class="level">位階 低</span>
                 <span class="tag">櫃通訊網路</span>
                 <span class="tag">權證無</span>
@@ -1292,7 +1110,7 @@
               </div>
               <img src="images/3672.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-太陽能">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子下游-太陽能">
               <div class="card-head">
                 <span class="sym">3713</span>
                 <span class="name">新晶投控</span>
@@ -1301,16 +1119,16 @@
                 <span class="tag">電子下游-太陽能</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/3713.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">4107</span>
-                <span class="name">邦特</span>
-                <span class="price">收盤 103.00</span>
+                <span class="sym">4126</span>
+                <span class="name">太醫</span>
+                <span class="price">收盤 72.10</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
@@ -1318,35 +1136,35 @@
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/4107.png" loading="lazy">
+              <img src="images/4126.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="櫃生技">
-              <div class="card-head">
-                <span class="sym">4120</span>
-                <span class="name">友華</span>
-                <span class="price">收盤 40.10</span>
-                <span class="level">位階 低</span>
-                <span class="tag">櫃生技</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/4120.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-生技">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">4129</span>
                 <span class="name">聯合</span>
-                <span class="price">收盤 66.80</span>
+                <span class="price">收盤 66.10</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/4129.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+              <div class="card-head">
+                <span class="sym">4131</span>
+                <span class="name">浩泰</span>
+                <span class="price">收盤 29.85</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-生技</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/4131.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-塑膠">
               <div class="card-head">
@@ -1362,47 +1180,47 @@
               </div>
               <img src="images/4304.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-塑膠">
+              <div class="card-head">
+                <span class="sym">4305</span>
+                <span class="name">世坤</span>
+                <span class="price">收盤 39.40</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-塑膠</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/4305.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
               <div class="card-head">
                 <span class="sym">4402</span>
                 <span class="name">郡都開發</span>
-                <span class="price">收盤 10.05</span>
+                <span class="price">收盤 10.25</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-紡織纖維</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/4402.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-紡織纖維">
               <div class="card-head">
                 <span class="sym">4441</span>
                 <span class="name">振大環球</span>
-                <span class="price">收盤 170.50</span>
+                <span class="price">收盤 170.00</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-紡織纖維</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/4441.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-連接元件">
-              <div class="card-head">
-                <span class="sym">4545</span>
-                <span class="name">銘鈺</span>
-                <span class="price">收盤 32.10</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">電子上游-連接元件</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/4545.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-電機">
               <div class="card-head">
@@ -1418,67 +1236,67 @@
               </div>
               <img src="images/4609.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="電子中游-LCD-TFT面板">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-化學工業">
               <div class="card-head">
-                <span class="sym">4749</span>
-                <span class="name">新應材</span>
-                <span class="price">收盤 584.00</span>
+                <span class="sym">4711</span>
+                <span class="name">永純</span>
+                <span class="price">收盤 14.60</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子中游-LCD-TFT面板</span>
-                <span class="tag">權證有</span>
+                <span class="tag">傳產-化學工業</span>
+                <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/4749.png" loading="lazy">
+              <img src="images/4711.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">4905</span>
                 <span class="name">台聯電</span>
-                <span class="price">收盤 76.50</span>
+                <span class="price">收盤 75.30</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/4905.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
               <div class="card-head">
-                <span class="sym">4950</span>
-                <span class="name">金耘國際</span>
-                <span class="price">收盤 15.05</span>
-                <span class="level">位階 佳</span>
+                <span class="sym">5013</span>
+                <span class="name">強新</span>
+                <span class="price">收盤 40.95</span>
+                <span class="level">位階 高</span>
                 <span class="tag">傳產-鋼鐵</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/4950.png" loading="lazy">
+              <img src="images/5013.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
               <div class="card-head">
-                <span class="sym">5013</span>
-                <span class="name">強新</span>
-                <span class="price">收盤 44.40</span>
-                <span class="level">位階 高</span>
-                <span class="tag">傳產-鋼鐵</span>
+                <span class="sym">5201</span>
+                <span class="name">凱衛</span>
+                <span class="price">收盤 25.45</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/5013.png" loading="lazy">
+              <img src="images/5201.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
               <div class="card-head">
                 <span class="sym">5212</span>
                 <span class="name">凌網</span>
-                <span class="price">收盤 47.05</span>
+                <span class="price">收盤 47.20</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
@@ -1488,16 +1306,16 @@
               </div>
               <img src="images/5212.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">5213</span>
                 <span class="name">亞昕</span>
-                <span class="price">收盤 18.05</span>
+                <span class="price">收盤 18.10</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/5213.png" loading="lazy">
@@ -1506,7 +1324,7 @@
               <div class="card-head">
                 <span class="sym">5263</span>
                 <span class="name">智崴</span>
-                <span class="price">收盤 72.30</span>
+                <span class="price">收盤 72.00</span>
                 <span class="level">位階 低</span>
                 <span class="tag">軟體-其他</span>
                 <span class="tag">權證有</span>
@@ -1530,25 +1348,11 @@
               </div>
               <img src="images/5310.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-IC-封測">
-              <div class="card-head">
-                <span class="sym">5344</span>
-                <span class="name">立衛</span>
-                <span class="price">收盤 10.25</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子上游-IC-封測</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/5344.png" loading="lazy">
-            </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
               <div class="card-head">
                 <span class="sym">5364</span>
                 <span class="name">力麗店</span>
-                <span class="price">收盤 7.43</span>
+                <span class="price">收盤 7.21</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-觀光</span>
                 <span class="tag">權證無</span>
@@ -1558,151 +1362,123 @@
               </div>
               <img src="images/5364.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="電子中游-網通">
-              <div class="card-head">
-                <span class="sym">5388</span>
-                <span class="name">中磊</span>
-                <span class="price">收盤 68.20</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">電子中游-網通</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨有</span>
-                <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $18,414</span>
-              </div>
-              <img src="images/5388.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">5455</span>
                 <span class="name">昇益</span>
-                <span class="price">收盤 26.75</span>
+                <span class="price">收盤 27.15</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/5455.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-營建">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
               <div class="card-head">
-                <span class="sym">5511</span>
-                <span class="name">德昌</span>
-                <span class="price">收盤 68.50</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-營建</span>
-                <span class="tag">權證有</span>
+                <span class="sym">5481</span>
+                <span class="name">新華</span>
+                <span class="price">收盤 19.00</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-其他</span>
+                <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/5511.png" loading="lazy">
+              <img src="images/5481.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="櫃文化創意">
-              <div class="card-head">
-                <span class="sym">6101</span>
-                <span class="name">寬魚國際</span>
-                <span class="price">收盤 35.30</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">櫃文化創意</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6101.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-IC-設計">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-IC-設計">
               <div class="card-head">
                 <span class="sym">6103</span>
                 <span class="name">合邦</span>
-                <span class="price">收盤 29.75</span>
+                <span class="price">收盤 29.65</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子上游-IC-設計</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/6103.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-消費電子">
-              <div class="card-head">
-                <span class="sym">6144</span>
-                <span class="name">得利影</span>
-                <span class="price">收盤 11.70</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子下游-消費電子</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6144.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-遊戲">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="軟體-遊戲">
               <div class="card-head">
                 <span class="sym">6169</span>
                 <span class="name">昱泉</span>
-                <span class="price">收盤 10.45</span>
+                <span class="price">收盤 10.00</span>
                 <span class="level">位階 低</span>
                 <span class="tag">軟體-遊戲</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/6169.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-遊戲">
               <div class="card-head">
-                <span class="sym">6482</span>
-                <span class="name">弘煜科</span>
-                <span class="price">收盤 20.60</span>
-                <span class="level">位階 低</span>
+                <span class="sym">6180</span>
+                <span class="name">橘子</span>
+                <span class="price">收盤 38.55</span>
+                <span class="level">位階 佳</span>
                 <span class="tag">軟體-遊戲</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/6482.png" loading="lazy">
+              <img src="images/6180.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-掃描器">
               <div class="card-head">
-                <span class="sym">6496</span>
-                <span class="name">科懋</span>
-                <span class="price">收盤 20.35</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-生技</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/6496.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
-              <div class="card-head">
-                <span class="sym">6527</span>
-                <span class="name">明達醫</span>
-                <span class="price">收盤 69.80</span>
+                <span class="sym">6228</span>
+                <span class="name">全譜</span>
+                <span class="price">收盤 17.50</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">傳產-生技</span>
+                <span class="tag">電子下游-掃描器</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/6228.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-網通">
+              <div class="card-head">
+                <span class="sym">6416</span>
+                <span class="name">瑞祺電通</span>
+                <span class="price">收盤 104.50</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-網通</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/6416.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="軟體-遊戲">
+              <div class="card-head">
+                <span class="sym">6482</span>
+                <span class="name">弘煜科</span>
+                <span class="price">收盤 20.10</span>
+                <span class="level">位階 低</span>
+                <span class="tag">軟體-遊戲</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/6527.png" loading="lazy">
+              <img src="images/6482.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6535</span>
                 <span class="name">順藥</span>
-                <span class="price">收盤 72.10</span>
+                <span class="price">收盤 70.60</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
@@ -1712,109 +1488,123 @@
               </div>
               <img src="images/6535.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-電機">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="傳產-電機">
               <div class="card-head">
                 <span class="sym">6609</span>
                 <span class="name">瀧澤科</span>
-                <span class="price">收盤 38.25</span>
+                <span class="price">收盤 36.95</span>
                 <span class="level">位階 高</span>
                 <span class="tag">傳產-電機</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/6609.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="電子上游-IP/ASIC">
               <div class="card-head">
-                <span class="sym">6661</span>
-                <span class="name">威健生技</span>
-                <span class="price">收盤 14.00</span>
+                <span class="sym">6643</span>
+                <span class="name">M31</span>
+                <span class="price">收盤 309.50</span>
                 <span class="level">位階 低</span>
-                <span class="tag">傳產-生技</span>
+                <span class="tag">電子上游-IP/ASIC</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/6643.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
+              <div class="card-head">
+                <span class="sym">6697</span>
+                <span class="name">東捷資訊</span>
+                <span class="price">收盤 49.90</span>
+                <span class="level">位階 高</span>
+                <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/6661.png" loading="lazy">
+              <img src="images/6697.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-航運">
+              <div class="card-head">
+                <span class="sym">6757</span>
+                <span class="name">台灣虎航</span>
+                <span class="price">收盤 51.50</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-航運</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨有</span>
+                <span class="tag">量遞減</span>
+                <span class="tag">保證金 原始 $13,906</span>
+              </div>
+              <img src="images/6757.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">6762</span>
-                <span class="name">達亞</span>
-                <span class="price">收盤 138.00</span>
+                <span class="sym">6767</span>
+                <span class="name">台微醫</span>
+                <span class="price">收盤 20.40</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/6762.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
-              <div class="card-head">
-                <span class="sym">6767</span>
-                <span class="name">台微醫</span>
-                <span class="price">收盤 20.10</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-生技</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/6767.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-IC-半導體設備">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-被動元件">
               <div class="card-head">
-                <span class="sym">6823</span>
-                <span class="name">濾能</span>
-                <span class="price">收盤 43.40</span>
+                <span class="sym">6792</span>
+                <span class="name">詠業</span>
+                <span class="price">收盤 44.65</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子上游-IC-半導體設備</span>
+                <span class="tag">電子上游-被動元件</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
+              <img src="images/6792.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-IC-半導體設備">
+              <div class="card-head">
+                <span class="sym">6823</span>
+                <span class="name">濾能</span>
+                <span class="price">收盤 42.50</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子上游-IC-半導體設備</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
               <img src="images/6823.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6844</span>
                 <span class="name">諾貝兒</span>
-                <span class="price">收盤 52.00</span>
+                <span class="price">收盤 51.60</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/6844.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-其他">
-              <div class="card-head">
-                <span class="sym">6855</span>
-                <span class="name">數泓科</span>
-                <span class="price">收盤 99.00</span>
-                <span class="level">位階 低</span>
-                <span class="tag">電子下游-其他</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6855.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-其他">
               <div class="card-head">
                 <span class="sym">6865</span>
                 <span class="name">偉康科技</span>
-                <span class="price">收盤 27.10</span>
+                <span class="price">收盤 26.55</span>
                 <span class="level">位階 高</span>
                 <span class="tag">軟體-其他</span>
                 <span class="tag">權證無</span>
@@ -1824,170 +1614,114 @@
               </div>
               <img src="images/6865.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6872</span>
                 <span class="name">浩宇生醫</span>
-                <span class="price">收盤 16.10</span>
+                <span class="price">收盤 15.80</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/6872.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="傳產-生技">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6919</span>
                 <span class="name">康霈*</span>
-                <span class="price">收盤 59.30</span>
+                <span class="price">收盤 60.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/6919.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子下游-工業電腦">
-              <div class="card-head">
-                <span class="sym">6928</span>
-                <span class="name">攸泰科技</span>
-                <span class="price">收盤 41.20</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">電子下游-工業電腦</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6928.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
-              <div class="card-head">
-                <span class="sym">6929</span>
-                <span class="name">佑全</span>
-                <span class="price">收盤 20.25</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-生技</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/6929.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
               <div class="card-head">
                 <span class="sym">6968</span>
                 <span class="name">萬達寵物</span>
-                <span class="price">收盤 36.35</span>
+                <span class="price">收盤 35.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-其他</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/6968.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-綠能環保">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-電機">
               <div class="card-head">
-                <span class="sym">6971</span>
-                <span class="name">惠民實業</span>
-                <span class="price">收盤 21.00</span>
+                <span class="sym">7642</span>
+                <span class="name">昶瑞機電</span>
+                <span class="price">收盤 48.70</span>
                 <span class="level">位階 低</span>
-                <span class="tag">傳產-綠能環保</span>
+                <span class="tag">傳產-電機</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/6971.png" loading="lazy">
+              <img src="images/7642.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-電機">
               <div class="card-head">
-                <span class="sym">7708</span>
-                <span class="name">全家餐飲</span>
-                <span class="price">收盤 89.50</span>
+                <span class="sym">7718</span>
+                <span class="name">友鋮</span>
+                <span class="price">收盤 43.80</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">傳產-觀光</span>
+                <span class="tag">傳產-電機</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/7708.png" loading="lazy">
+              <img src="images/7718.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子下游-顯示器">
               <div class="card-head">
-                <span class="sym">7747</span>
-                <span class="name">昕奇雲端</span>
-                <span class="price">收盤 107.00</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">軟體-系統整合</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/7747.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
-              <div class="card-head">
-                <span class="sym">7760</span>
-                <span class="name">享溫馨</span>
-                <span class="price">收盤 32.00</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-觀光</span>
+                <span class="sym">7753</span>
+                <span class="name">星亞</span>
+                <span class="price">收盤 31.95</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子下游-顯示器</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/7760.png" loading="lazy">
+              <img src="images/7753.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-IC-設計">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">7770</span>
-                <span class="name">君曜</span>
-                <span class="price">收盤 38.90</span>
+                <span class="sym">7799</span>
+                <span class="name">禾榮科</span>
+                <span class="price">收盤 416.00</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">電子上游-IC-設計</span>
+                <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/7770.png" loading="lazy">
+              <img src="images/7799.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-綠能環保">
-              <div class="card-head">
-                <span class="sym">7786</span>
-                <span class="name">東方風能</span>
-                <span class="price">收盤 99.80</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-綠能環保</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/7786.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">7814</span>
                 <span class="name">海昌生技</span>
-                <span class="price">收盤 25.95</span>
+                <span class="price">收盤 26.05</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/7814.png" loading="lazy">
@@ -1996,7 +1730,7 @@
               <div class="card-head">
                 <span class="sym">7819</span>
                 <span class="name">精誠金融</span>
-                <span class="price">收盤 29.80</span>
+                <span class="price">收盤 28.70</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">軟體-系統整合</span>
                 <span class="tag">權證無</span>
@@ -2006,25 +1740,11 @@
               </div>
               <img src="images/7819.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-綠能環保">
-              <div class="card-head">
-                <span class="sym">7842</span>
-                <span class="name">天能綠電</span>
-                <span class="price">收盤 83.00</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-綠能環保</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/7842.png" loading="lazy">
-            </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-百貨">
               <div class="card-head">
                 <span class="sym">8066</span>
                 <span class="name">來思達</span>
-                <span class="price">收盤 13.10</span>
+                <span class="price">收盤 13.00</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-百貨</span>
                 <span class="tag">權證無</span>
@@ -2038,7 +1758,7 @@
               <div class="card-head">
                 <span class="sym">8101</span>
                 <span class="name">華冠</span>
-                <span class="price">收盤 8.02</span>
+                <span class="price">收盤 8.16</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子下游-手機製造</span>
                 <span class="tag">權證無</span>
@@ -2052,7 +1772,7 @@
               <div class="card-head">
                 <span class="sym">8171</span>
                 <span class="name">天宇</span>
-                <span class="price">收盤 17.10</span>
+                <span class="price">收盤 16.90</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子中游-電源供應器</span>
                 <span class="tag">權證無</span>
@@ -2062,11 +1782,25 @@
               </div>
               <img src="images/8171.png" loading="lazy">
             </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子上游-IP/ASIC">
+              <div class="card-head">
+                <span class="sym">8227</span>
+                <span class="name">巨有科技</span>
+                <span class="price">收盤 192.50</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子上游-IP/ASIC</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/8227.png" loading="lazy">
+            </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="軟體-其他">
               <div class="card-head">
                 <span class="sym">8272</span>
                 <span class="name">全景軟體</span>
-                <span class="price">收盤 78.00</span>
+                <span class="price">收盤 77.00</span>
                 <span class="level">位階 高</span>
                 <span class="tag">軟體-其他</span>
                 <span class="tag">權證無</span>
@@ -2076,35 +1810,49 @@
               </div>
               <img src="images/8272.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="軟體-系統整合">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
-                <span class="sym">8416</span>
-                <span class="name">實威</span>
-                <span class="price">收盤 165.50</span>
+                <span class="sym">8279</span>
+                <span class="name">生展</span>
+                <span class="price">收盤 78.60</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">軟體-系統整合</span>
+                <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/8416.png" loading="lazy">
+              <img src="images/8279.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-綠能環保">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-綠能環保">
               <div class="card-head">
-                <span class="sym">8440</span>
-                <span class="name">綠電</span>
-                <span class="price">收盤 16.90</span>
-                <span class="level">位階 低</span>
+                <span class="sym">8341</span>
+                <span class="name">日友</span>
+                <span class="price">收盤 72.50</span>
+                <span class="level">位階 佳</span>
                 <span class="tag">傳產-綠能環保</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/8341.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+              <div class="card-head">
+                <span class="sym">8424</span>
+                <span class="name">惠普</span>
+                <span class="price">收盤 66.20</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/8440.png" loading="lazy">
+              <img src="images/8424.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-文創娛樂">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-文創娛樂">
               <div class="card-head">
                 <span class="sym">8450</span>
                 <span class="name">霹靂</span>
@@ -2113,44 +1861,16 @@
                 <span class="tag">傳產-文創娛樂</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
+                <span class="tag">量遞減</span>
                 
               </div>
               <img src="images/8450.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
-              <div class="card-head">
-                <span class="sym">8941</span>
-                <span class="name">關中</span>
-                <span class="price">收盤 42.95</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-其他</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
-                
-              </div>
-              <img src="images/8941.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-營建">
-              <div class="card-head">
-                <span class="sym">9906</span>
-                <span class="name">欣巴巴</span>
-                <span class="price">收盤 29.65</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-營建</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/9906.png" loading="lazy">
-            </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
               <div class="card-head">
-                <span class="sym">9928</span>
-                <span class="name">中視</span>
-                <span class="price">收盤 14.80</span>
+                <span class="sym">8487</span>
+                <span class="name">愛爾達-創</span>
+                <span class="price">收盤 56.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-其他</span>
                 <span class="tag">權證無</span>
@@ -2158,27 +1878,27 @@
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/9928.png" loading="lazy">
+              <img src="images/8487.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+            <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="傳產-自行車">
               <div class="card-head">
-                <span class="sym">9929</span>
-                <span class="name">秋雨</span>
-                <span class="price">收盤 10.55</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-其他</span>
-                <span class="tag">權證無</span>
-                <span class="tag">期貨無</span>
+                <span class="sym">9914</span>
+                <span class="name">美利達</span>
+                <span class="price">收盤 56.90</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-自行車</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨有</span>
                 <span class="tag">量遞增</span>
-                
+                <span class="tag">保證金 原始 $15,364</span>
               </div>
-              <img src="images/9929.png" loading="lazy">
+              <img src="images/9914.png" loading="lazy">
             </div></div>
         </section>
         <section class="panel" id="panel-D">
-          <div class="panel-meta">顯示 <span class="shown-count">21</span> / 21 檔</div>
+          <div class="panel-meta">顯示 <span class="shown-count">36</span> / 36 檔</div>
           <div class="grid">
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-鋼鐵">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="傳產-鋼鐵">
               <div class="card-head">
                 <span class="sym">1584</span>
                 <span class="name">精剛</span>
@@ -2187,40 +1907,40 @@
                 <span class="tag">傳產-鋼鐵</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/1584.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="電子上游-IC-設計">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-鋼鐵">
               <div class="card-head">
-                <span class="sym">2454</span>
-                <span class="name">聯發科</span>
-                <span class="price">收盤 3705.00</span>
+                <span class="sym">2063</span>
+                <span class="name">世鎧精密</span>
+                <span class="price">收盤 21.55</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子上游-IC-設計</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨有</span>
-                <span class="tag">量遞減</span>
-                <span class="tag">保證金 原始 $1,500,525，小 $75,027</span>
-              </div>
-              <img src="images/2454.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
-              <div class="card-head">
-                <span class="sym">2528</span>
-                <span class="name">皇普</span>
-                <span class="price">收盤 16.35</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-營建</span>
+                <span class="tag">傳產-鋼鐵</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/2528.png" loading="lazy">
+              <img src="images/2063.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-營建">
+            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="電子上游-IC-設計">
+              <div class="card-head">
+                <span class="sym">2454</span>
+                <span class="name">聯發科</span>
+                <span class="price">收盤 3680.00</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子上游-IC-設計</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨有</span>
+                <span class="tag">量遞減</span>
+                <span class="tag">保證金 原始 $1,490,400，小 $74,520</span>
+              </div>
+              <img src="images/2454.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="有" data-warrant="有" data-sector="傳產-營建">
               <div class="card-head">
                 <span class="sym">2542</span>
                 <span class="name">興富發</span>
@@ -2229,30 +1949,30 @@
                 <span class="tag">傳產-營建</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨有</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 <span class="tag">保證金 原始 $10,085</span>
               </div>
               <img src="images/2542.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-百貨">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
               <div class="card-head">
-                <span class="sym">2906</span>
-                <span class="name">高林</span>
-                <span class="price">收盤 13.25</span>
-                <span class="level">位階 佳</span>
-                <span class="tag">傳產-百貨</span>
+                <span class="sym">2718</span>
+                <span class="name">全心投控</span>
+                <span class="price">收盤 33.80</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-營建</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/2906.png" loading="lazy">
+              <img src="images/2718.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子上游-連接元件">
               <div class="card-head">
                 <span class="sym">3023</span>
                 <span class="name">信邦</span>
-                <span class="price">收盤 262.50</span>
+                <span class="price">收盤 267.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子上游-連接元件</span>
                 <span class="tag">權證有</span>
@@ -2262,53 +1982,137 @@
               </div>
               <img src="images/3023.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-LCD-零組件">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-PCB-製造">
               <div class="card-head">
-                <span class="sym">3523</span>
-                <span class="name">迎輝</span>
-                <span class="price">收盤 12.00</span>
+                <span class="sym">3115</span>
+                <span class="name">富榮綱</span>
+                <span class="price">收盤 7.62</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子中游-LCD-零組件</span>
+                <span class="tag">電子上游-PCB-製造</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/3523.png" loading="lazy">
+              <img src="images/3115.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="電子中游-儀器設備工程">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子上游-IC-設計">
               <div class="card-head">
-                <span class="sym">3551</span>
-                <span class="name">世禾</span>
-                <span class="price">收盤 163.00</span>
+                <span class="sym">3438</span>
+                <span class="name">類比科</span>
+                <span class="price">收盤 49.35</span>
                 <span class="level">位階 低</span>
-                <span class="tag">電子中游-儀器設備工程</span>
-                <span class="tag">權證有</span>
-                <span class="tag">期貨無</span>
-                <span class="tag">量遞增</span>
-                
-              </div>
-              <img src="images/3551.png" loading="lazy">
-            </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-生技">
-              <div class="card-head">
-                <span class="sym">4127</span>
-                <span class="name">天良</span>
-                <span class="price">收盤 28.20</span>
-                <span class="level">位階 低</span>
-                <span class="tag">傳產-生技</span>
+                <span class="tag">電子上游-IC-設計</span>
                 <span class="tag">權證有</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞減</span>
                 
               </div>
-              <img src="images/4127.png" loading="lazy">
+              <img src="images/3438.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-觀光">
+              <div class="card-head">
+                <span class="sym">3522</span>
+                <span class="name">御嵿</span>
+                <span class="price">收盤 9.54</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-觀光</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/3522.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子中游-LCD-零組件">
+              <div class="card-head">
+                <span class="sym">3523</span>
+                <span class="name">迎輝</span>
+                <span class="price">收盤 11.15</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-LCD-零組件</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/3523.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子中游-儀器設備工程">
+              <div class="card-head">
+                <span class="sym">3551</span>
+                <span class="name">世禾</span>
+                <span class="price">收盤 162.00</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-儀器設備工程</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/3551.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+              <div class="card-head">
+                <span class="sym">4529</span>
+                <span class="name">淳紳</span>
+                <span class="price">收盤 2.85</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-其他</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/4529.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-化學工業">
+              <div class="card-head">
+                <span class="sym">4739</span>
+                <span class="name">康普</span>
+                <span class="price">收盤 63.50</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-化學工業</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/4739.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-營建">
+              <div class="card-head">
+                <span class="sym">4907</span>
+                <span class="name">富宇</span>
+                <span class="price">收盤 38.20</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-營建</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/4907.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-被動元件">
+              <div class="card-head">
+                <span class="sym">4923</span>
+                <span class="name">力士</span>
+                <span class="price">收盤 42.40</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子上游-被動元件</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/4923.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="傳產-其他">
               <div class="card-head">
                 <span class="sym">5314</span>
                 <span class="name">世紀*</span>
-                <span class="price">收盤 20.05</span>
+                <span class="price">收盤 19.80</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-其他</span>
                 <span class="tag">權證有</span>
@@ -2318,11 +2122,81 @@
               </div>
               <img src="images/5314.png" loading="lazy">
             </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-其他">
+              <div class="card-head">
+                <span class="sym">5345</span>
+                <span class="name">馥鴻</span>
+                <span class="price">收盤 18.40</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-其他</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/5345.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="有" data-warrant="有" data-sector="傳產-百貨">
+              <div class="card-head">
+                <span class="sym">5904</span>
+                <span class="name">寶雅</span>
+                <span class="price">收盤 68.70</span>
+                <span class="level">位階 低</span>
+                <span class="tag">傳產-百貨</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨有</span>
+                <span class="tag">量遞減</span>
+                <span class="tag">保證金 原始 $18,549，小 $928</span>
+              </div>
+              <img src="images/5904.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="金融-證券">
+              <div class="card-head">
+                <span class="sym">6023</span>
+                <span class="name">元大期貨</span>
+                <span class="price">收盤 79.80</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">金融-證券</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/6023.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子中游-散熱零組件">
+              <div class="card-head">
+                <span class="sym">6124</span>
+                <span class="name">業強</span>
+                <span class="price">收盤 23.65</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子中游-散熱零組件</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/6124.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="有" data-sector="櫃電子零組件">
+              <div class="card-head">
+                <span class="sym">6203</span>
+                <span class="name">海韻電</span>
+                <span class="price">收盤 44.45</span>
+                <span class="level">位階 低</span>
+                <span class="tag">櫃電子零組件</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞增</span>
+                
+              </div>
+              <img src="images/6203.png" loading="lazy">
+            </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6523</span>
                 <span class="name">達爾膚</span>
-                <span class="price">收盤 84.00</span>
+                <span class="price">收盤 82.20</span>
                 <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
@@ -2332,26 +2206,26 @@
               </div>
               <img src="images/6523.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子下游-消費電子">
               <div class="card-head">
-                <span class="sym">6754</span>
-                <span class="name">匯僑設計</span>
-                <span class="price">收盤 38.65</span>
+                <span class="sym">6743</span>
+                <span class="name">安普新</span>
+                <span class="price">收盤 30.95</span>
                 <span class="level">位階 佳</span>
-                <span class="tag">傳產-其他</span>
+                <span class="tag">電子下游-消費電子</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
                 <span class="tag">量遞增</span>
                 
               </div>
-              <img src="images/6754.png" loading="lazy">
+              <img src="images/6743.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6794</span>
                 <span class="name">向榮生技</span>
-                <span class="price">收盤 65.70</span>
-                <span class="level">位階 低</span>
+                <span class="price">收盤 65.80</span>
+                <span class="level">位階 佳</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
@@ -2360,25 +2234,39 @@
               </div>
               <img src="images/6794.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-被動元件">
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-被動元件">
               <div class="card-head">
                 <span class="sym">6821</span>
                 <span class="name">聯寶</span>
-                <span class="price">收盤 36.25</span>
+                <span class="price">收盤 36.35</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子上游-被動元件</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/6821.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子下游-工業電腦">
+              <div class="card-head">
+                <span class="sym">6922</span>
+                <span class="name">宸曜</span>
+                <span class="price">收盤 179.00</span>
+                <span class="level">位階 低</span>
+                <span class="tag">電子下游-工業電腦</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/6922.png" loading="lazy">
             </div>
             <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="傳產-生技">
               <div class="card-head">
                 <span class="sym">6949</span>
                 <span class="name">沛爾生醫-創</span>
-                <span class="price">收盤 36.00</span>
+                <span class="price">收盤 32.40</span>
                 <span class="level">位階 低</span>
                 <span class="tag">傳產-生技</span>
                 <span class="tag">權證無</span>
@@ -2392,7 +2280,7 @@
               <div class="card-head">
                 <span class="sym">7722</span>
                 <span class="name">LINEPAY</span>
-                <span class="price">收盤 234.50</span>
+                <span class="price">收盤 231.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">軟體-其他</span>
                 <span class="tag">權證有</span>
@@ -2402,11 +2290,25 @@
               </div>
               <img src="images/7722.png" loading="lazy">
             </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-汽車零組件">
+              <div class="card-head">
+                <span class="sym">7736</span>
+                <span class="name">虎山</span>
+                <span class="price">收盤 69.00</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-汽車零組件</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/7736.png" loading="lazy">
+            </div>
             <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子中游-儀器設備工程">
               <div class="card-head">
                 <span class="sym">7828</span>
                 <span class="name">創新服務</span>
-                <span class="price">收盤 1285.00</span>
+                <span class="price">收盤 1220.00</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子中游-儀器設備工程</span>
                 <span class="tag">權證有</span>
@@ -2430,16 +2332,30 @@
               </div>
               <img src="images/8084.png" loading="lazy">
             </div>
-            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="電子上游-IC-設計">
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="有" data-sector="電子中游-網通">
+              <div class="card-head">
+                <span class="sym">8097</span>
+                <span class="name">常珵</span>
+                <span class="price">收盤 46.80</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">電子中游-網通</span>
+                <span class="tag">權證有</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/8097.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞增" data-futures="無" data-warrant="無" data-sector="電子上游-IC-設計">
               <div class="card-head">
                 <span class="sym">8102</span>
                 <span class="name">傑霖科技</span>
-                <span class="price">收盤 40.30</span>
+                <span class="price">收盤 40.50</span>
                 <span class="level">位階 低</span>
                 <span class="tag">電子上游-IC-設計</span>
                 <span class="tag">權證無</span>
                 <span class="tag">期貨無</span>
-                <span class="tag">量遞減</span>
+                <span class="tag">量遞增</span>
                 
               </div>
               <img src="images/8102.png" loading="lazy">
@@ -2471,6 +2387,20 @@
                 
               </div>
               <img src="images/8291.png" loading="lazy">
+            </div>
+            <div class="card" data-vol="遞減" data-futures="無" data-warrant="無" data-sector="傳產-其他">
+              <div class="card-head">
+                <span class="sym">9911</span>
+                <span class="name">櫻花</span>
+                <span class="price">收盤 75.40</span>
+                <span class="level">位階 佳</span>
+                <span class="tag">傳產-其他</span>
+                <span class="tag">權證無</span>
+                <span class="tag">期貨無</span>
+                <span class="tag">量遞減</span>
+                
+              </div>
+              <img src="images/9911.png" loading="lazy">
             </div></div>
         </section>
 <script>
